@@ -38,7 +38,7 @@ ARCH ?= $(shell go env GOARCH)
 OS ?= $(shell uname -s | tr A-Z a-z)
 K8S_LATEST_VER ?= $(shell curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)
 export CONTROLLER_IMG ?= $(REGISTRY)/$(IMAGE_NAME)
-TAG ?= v1.18.0
+TAG ?= main
 # Commit the image is built from, stored in the revision label of the image
 GIT_COMMIT ?= $(shell git rev-parse HEAD)
 
@@ -379,4 +379,4 @@ deploy-projectsveltos: $(KUSTOMIZE)
 
 sveltos-agent:
 	@echo "Downloading sveltos-agent manifest"
-	curl -L -H "Authorization: token $$GITHUB_PAT" https://raw.githubusercontent.com/projectsveltos/sveltos-agent/$(TAG)/manifest/manifest.yaml -o ./test/sveltos-agent.yaml
+	curl -L https://raw.githubusercontent.com/projectsveltos/sveltos-agent/$(TAG)/manifest/manifest.yaml -o ./test/sveltos-agent.yaml
