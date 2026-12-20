@@ -1,4 +1,6 @@
 [![CI](https://github.com/projectsveltos/techsupport/actions/workflows/main.yaml/badge.svg)](https://github.com/projectsveltos/techsupport/actions)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/projectsveltos/techsupport/badge)](https://scorecard.dev/viewer/?uri=github.com/projectsveltos/techsupport)
+[![CodeQL](https://github.com/projectsveltos/techsupport/actions/workflows/codeql.yaml/badge.svg)](https://github.com/projectsveltos/techsupport/actions/workflows/codeql.yaml)
 [![License](https://img.shields.io/badge/license-proprietary-lightgrey.svg)](LICENSE)
 [![Slack](https://img.shields.io/badge/join%20slack-%23projectsveltos-brighteen)](https://join.slack.com/t/projectsveltos/shared_invite/zt-1hraownbr-W8NTs6LTimxLPB8Erj8Q6Q)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/company/projectsveltos/)
@@ -14,7 +16,10 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/projectsveltos/sveltos/main/docs/assets/logo.png" width="200">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/projectsveltos/sveltos/main/docs/assets/logo.png" width="200">
+  <img src="https://raw.githubusercontent.com/projectsveltos/sveltos/main/docs/assets/mascott/admiral-sveltopus-fleet-whitebg.png" width="220" alt="Admiral Sveltopus, the Sveltos mascot">
+</p>
 
 Please refere to sveltos [documentation](https://projectsveltos.github.io/sveltos/).
 
@@ -23,16 +28,16 @@ Sveltos service collecting techsupport from management and managed clusters.
 
 ## License
 
-Copyright (c) 2026 Sveltos SRL. All rights reserved.
+Copyright 2022.
 
-This repository is proprietary and confidential. See [LICENSE](LICENSE) for
-the full terms. The source code is not open source.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
 
-The published container images and binaries are free to use, including in
-production and as part of your own product, under the terms in
-[LICENSE-BINARY](LICENSE-BINARY), also available at
-https://website.projectsveltos.io/license. Features that require a Sveltos
-Enterprise license (for example pull-mode, ClusterPromotion, grouping, restricted
-RBACs, etc.) need a valid license key to work fully. You can run the images without
-a key: whatever works without one is free to use.
-To get a license, see https://website.projectsveltos.io/pricing/.
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
